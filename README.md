@@ -130,7 +130,7 @@ XGBoost was optimised using two approaches:
 
 ```bash
 git clone https://github.com/sofiaschanton/REPO_NAME.git
-cd REPO_NAME
+cd financeGuard-churn-ml
 pip install -r requirements.txt
 jupyter notebook
 ```
